@@ -607,6 +607,11 @@ main {
 }
 
 @media (max-width: 575.98px) {
+  .na .navbar-brand {
+    max-width: calc(100% - 4.5rem);
+    white-space: normal;
+  }
+
   .hero-actions {
     flex-direction: column;
     align-items: center;
